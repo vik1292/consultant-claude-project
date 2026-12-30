@@ -1,4 +1,4 @@
-# Hire your McK: consulting-style decks
+# Hire your consultant: consulting-style decks
 
 ## Hard rules
 
